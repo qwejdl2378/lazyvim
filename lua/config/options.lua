@@ -3,3 +3,5 @@
 -- Add any additional options here
 vim.g.mapleader = ","
 vim.keymap.set("n", "<Leader>r", ":source ~/.config/nvim/init.lua <CR>", { desc = "Reload Neovim config" })
+vim.g.lazyvim_python_lsp = "basepyright"
+vim.g.lazyvim_python_ruff = "ruff"
